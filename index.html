@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Team Page</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Our Team</h1>
+            <p class="subtitle">Meet the talented people behind our success</p>
+            <div class="header-controls">
+                <button class="btn btn-refresh" id="refreshBtn" title="Refresh team data">
+                    🔄 Refresh
+                </button>
+            </div>
+        </header>
+
+        <div class="filters-container" id="filtersContainer" style="display: none;">
+            <div class="filters-wrapper">
+                <input 
+                    type="text" 
+                    id="searchInput" 
+                     class="search-box" 
+                    placeholder="Search by name or role..."
+                    aria-label="Search team members"
+                >
+                <div class="role-filters" id="roleFilters"></div>
+            </div>
+            <button class="btn btn-small" id="clearFiltersBtn">Clear Filters</button>
+        </div>
+
+        <div class="loading" id="loading">
+            <div class="spinner"></div>
+            <p>Loading team members...</p>
+        </div>
+
+        <div class="team-grid" id="teamGrid">
+        </div>
+
+        <div class="error" id="error" style="display: none;">
+            <p>Failed to load team members. Please try again later.</p>
+        </div>
+
+        <div class="team-stats" id="teamStats" style="display: none;">
+             <p><span id="memberCount">0</span> team members</p>
+        </div>
+
+        <div class="modal" id="profileModal">
+            <div class="modal-content">
+                <button class="modal-close" id="modalCloseBtn" aria-label="Close modal">×</button>
+                
+                <div class="modal-header">
+                    <div class="modal-image">
+                        <img id="modalImage" src="" alt="" class="modal-img">
+                        <div class="image-fallback-modal" id="modalImageFallback"></div>
+                    </div>
+                </div>
+
+                <div class="modal-body">
+                    <h2 id="modalName" class="modal-name"></h2>
+                    <p id="modalRole" class="modal-role"></p>
+                    
+                    <div class="modal-section">
+                        <h3>About</h3>
+                        <p id="modalBio" class="modal-bio"></p>
+                    </div>
+
+                    <div class="modal-section">
+                         <h3>Contact</h3>
+                        <div class="modal-contact" id="modalContact"></div>
+                    </div>
+
+                    <div class="modal-section">
+                        <h3>Connect</h3>
+                        <div class="modal-social" id="modalSocial"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

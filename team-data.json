@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "Sarah Johnson",
+    "role": "Frontend Developer",
+    "image_url": "images/sarah.jpg",
+    "bio": "Expert in React and modern JavaScript with a passion for user-centered design.",
+    "email": "sarah.johnson@company.com",
+    "social_links": {
+      "github": "https://github.com",
+      "linkedin": "https://linkedin.com/in/sarahjohnson"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Michael Chen",
+    "role": "Backend Developer",
+    "image_url": "images/michael.jpg",
+    "bio": "Full-stack developer specializing in scalable web applications and cloud infrastructure.",
+    "email": "michael.chen@company.com",
+    "social_links": {
+      "github": "https://github.com",
+      "linkedin": "https://linkedin.com/in/michaelchen"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Emily Rodriguez",
+    "role": "UI/UX Designer",
+    "image_url": "images/emily.jpg",
+    "bio": "Creative designer focused on crafting beautiful and intuitive user experiences.",
+    "email": "emily.rodriguez@company.com",
+    "social_links": {
+      "github": "https://github.com",
+      "linkedin": "https://linkedin.com/in/emilyrodriguez"
+    }
+  },
+  {
+    "id": 4,
+    "name": "David Kim",
+    "role": "DevOps Engineer",
+    "image_url": "images/david.jpg",
+    "bio": "Infrastructure specialist ensuring smooth deployments and system reliability.",
+    "email": "david.kim@company.com",
+    "social_links": {
+      "github": "https://github.com",
+      "linkedin": "https://linkedin.com/in/davidkim"
+    }
+  },
+  {
+    "id": 5,
+    "name": "Jessica Martinez",
+    "role": "Product Manager",
+    "image_url": "images/jessica.jpg",
+    "bio": "Strategic product leader building data-driven solutions and fostering team collaboration.",
+    "email": "jessica.martinez@company.com",
+    "social_links": {
+      "github": "https://github.com",
+      "linkedin": "https://linkedin.com/in/jessicamartinez"
+    }
+  },
+  {
+    "id": 6,
+    "name": "Alex Thompson",
+    "role": "QA Engineer",
+    "image_url": "images/alex.jpg",
+    "bio": "Quality assurance expert committed to delivering bug-free, high-quality software.",
+    "email": "alex.thompson@company.com",
+    "social_links": {
+      "github": "https://github.com",
+      "linkedin": "https://linkedin.com/in/alexthompson"
+    }
+  }
+]
